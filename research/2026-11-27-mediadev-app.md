@@ -17,7 +17,7 @@ Build a custom estimate for:
 
 1. **Discovery Wizard:** choose an industry category, brand name, slogan, 3-color theme, Google Font, optional logo, budget ($500–$5,000) and timeline.
 2. **Build-a-Quote:** configure the project track, pages/screens, design polish, core dev features and managed cloud hosting.
-3. **Finalize & Share:** add instructions, email the quote to contact@mediagroup.dev, call 502-665-0031, or export as PDF, Word, standalone HTML, Excel or JSON.
+3. **Finalize & Share:** add instructions, email the quote to contact@mediagroup.dev, call +1-270-440-4872, or export as PDF, Word, standalone HTML, Excel or JSON.
 
 ## Features (from the structured data)
 
@@ -43,4 +43,4 @@ Build a custom estimate for:
 ## Contact
 
 - Email: contact@mediagroup.dev
-- Phone: 502-665-0031
+- Phone: +1-270-440-4872
